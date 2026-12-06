@@ -103,7 +103,14 @@
 - 키는 128GB에 Apple 계정을 로그인하지 않고, 화면 공유 클립보드로 64GB 암호 앱에서 복사 → 128GB 터미널에 붙여 넣기. 끝나고 클립보드 덮어쓰기.
 - 모델 고민: 처음엔 비용 때문에 Sonnet 추천 → "오케스트레이션이 목표면 지휘자는 똑똑해야지" → **지휘자 = Opus 5.5**, 일꾼(하위 에이전트) = Sonnet, 반복 일 = Haiku·로컬 LLM으로 나누기로(5단계).
 - 결과: `✓ Hermes is ready. Model: claude-opus-5-5`. 기본값: 최대 반복 150, 압축 기준 0.50.
-- 다음: `hermes`로 첫 대화
+- `hermes` 첫 실행 → 노란 **HERMES-AGENT** 간판이 뜬다. "개쩔게 멋있는데 ㅋㅋ"
+
+  ![헤르메스 첫 실행 화면](img/1-3_hermes_first_launch.webp)
+
+  - 왼쪽 아래: 두뇌 `claude-opus-5-5`, 사는 곳 `/Users/…`(128GB 맥)
+  - Available Tools(쓸 수 있는 손발): 브라우저 조작, 코드 실행, **delegation(일 나눠 맡기기 = 오케스트레이션)**, 파일 읽고 쓰기, 그림 만들기, 기억
+  - Available Skills(배워 둔 요령): apple-notes·reminders, **claude-code**, **youtube-content**, **obsidian**, email, arxiv 등 — 하고 싶은 일(유튜브·일정·노트)이 이미 기본 스킬에 들어 있다
+- 다음: 첫 질문 던지기
 
 ---
 
