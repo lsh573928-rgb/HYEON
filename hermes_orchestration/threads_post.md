@@ -50,7 +50,10 @@ curl = 택배 기사, | = 컨베이어 벨트, false = 하지 마
 
 ## #1 영상 붙여 올리기 — 플랫폼별 글
 
-첨부: 스레드 = 표지 사진 → `reels_01_jazz.mp4`(재즈 배경음, 19초) → 헤르메스 배너 순. 인스타 = 소리 없는 `reels_01.mp4` + 앱 안 음악. 효과음판은 정신없어서 버림.
+첨부: 스레드 = 표지 사진 → `reels_01_longstroll.mp4`(트럼펫 재즈, 19초) → 헤르메스 배너 순. 인스타 = 소리 없는 `reels_01.mp4` + 앱 안 음악. 효과음판은 정신없어서 버림.
+
+음악 출처 표기(영상 올릴 때 글 맨 끝에 꼭 넣기 — CC BY 4.0 조건):
+`🎵 Music: "Long Stroll" Kevin MacLeod (incompetech.com) · CC BY 4.0`
 
 ### 스레드 (짧게, 영상 + 위 #1 본문 중 줄여서)
 로컬 AI 삽질 일기 #1 ⛏️
@@ -66,6 +69,8 @@ curl = 택배 기사, | = 컨베이어 벨트
 다음 편: 비서의 첫 대답
 
 #로컬AI삽질일기 #ClaudeCode
+
+🎵 Music: "Long Stroll" Kevin MacLeod (incompetech.com) · CC BY 4.0
 
 ### 인스타그램 릴스
 로컬 AI 삽질 일기 #1 ⛏️
