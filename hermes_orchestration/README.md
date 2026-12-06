@@ -94,7 +94,12 @@
 - 64GB도 화면 공유·원격 로그인은 켜 둠 → 나중에 폰(Tailscale + VNC 앱)으로 집 맥 조종할 때 쓴다.
 - 소감: "화면 공유로 처음 켜 봤는데 겁나 신기하네" — 모니터 하나로 맥 두 대를 동시에.
 
-**지시 1-3**: 본부(128GB) 맥에 헤르메스 설치 + Claude 연결 → 대기 중
+**1-3 헤르메스 설치 (진행 중)**
+- 첫 시도: `source ~/.zshrc` → "no such file". `ls ~/.local/bin`엔 python·uv만, 설치 일지도 없음 → 설치 줄을 아직 안 친 것이었다.
+- 설치 줄 실행 → 전부 ✓. v0.23.6 안정판. 설치 과정이 **`.zshrc` 메모장을 새로 만들고** 헤르메스 위치를 적어 둔다 → 아까 '파일 없음'은 순서가 바뀐 탓.
+- `hermes config set auth.adopt_external_logins false` → ✓ (아빠 카드 금지)
+- `hermes --version` → Hermes Agent v0.23.6 · stable · Up to date
+- 다음: `hermes setup`으로 Claude 연결 → 첫 대화
 
 ---
 
@@ -143,6 +148,14 @@
 | `auth` | 오쓰 | authentication, 인증·로그인 |
 | `adopt` / `external` / `logins` | 어답트 / 익스터널 / 로그인즈 | 가져다 쓰다 / 바깥의 / 로그인들 |
 | `false` | 폴스 | 아니오(반대 `true` 트루) |
+
+### 디버깅 때 쓴 명령
+| 명령 | 발음 | 뜻 |
+|---|---|---|
+| `ls ~/.local/bin` | 엘에스 | list — 프로그램 서랍 열어 보기 |
+| `tail -30 파일` | 테일 | 꼬리 — 파일 끝 30줄만 보기 |
+| `ls -a ~ \| grep -E "a\|b"` | 엘에스 마이너스 에이, 그렙 | 숨김 파일까지 목록 → 그중 a나 b가 든 것만 찾기 |
+| `hermes --version` | 버전 | 몇 번째 판인지 = 제대로 깔렸는지 확인 |
 
 ---
 
